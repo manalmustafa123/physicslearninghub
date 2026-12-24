@@ -23,7 +23,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:36px 64px;align-items:start}
 .wall{background:var(--teal);margin:0 var(--gut);padding:clamp(6px,.7vw,10px)}
 .wall-in{background:#000;padding:clamp(6px,.8vw,10px);display:grid;gap:clamp(6px,.8vw,10px)}
-.lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,38%);align-items:center;gap:16px}.lead video{display:block;width:100%;height:clamp(120px,15vw,215px);object-fit:cover;order:2}
+.lead{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:clamp(6px,.8vw,10px)}.lead video{display:block;width:100%;aspect-ratio:2.75;min-height:120px;object-fit:cover;order:2}
 .name{padding:10px 14px}.name h1{font-size:clamp(34px,4.6vw,66px);line-height:1.12}.name p{font:500 20px var(--head)}
 .doors{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(6px,.8vw,10px)}
 .doors a{color:var(--ink);text-decoration:none}.doors video,.doors canvas{display:block;width:100%;aspect-ratio:1.9;object-fit:cover}
@@ -71,7 +71,7 @@ table{border-collapse:collapse;width:100%;margin-top:14px}td,th{border-top:1px s
 #menu{display:block;background:none;border:2px solid var(--teal);color:var(--teal);font:700 17px var(--head);text-transform:uppercase;min-height:46px;padding:6px 16px}
 nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);flex-direction:column;gap:0;padding:0 var(--gut) 16px;border-bottom:3px solid var(--teal)}nav.open{display:flex}nav a{font-size:22px}
 .g3,.g4,.g5{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.keys{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.g3,.g4,.g5{grid-template-columns:repeat(2,minmax(0,1fr))}.photo,.hero{grid-template-columns:minmax(0,1fr) minmax(0,36%)}.wall{margin:0}.name{padding:8px}.name h1{font-size:34px}.lead{gap:6px}.doors{grid-template-columns:repeat(2,minmax(0,1fr))}.doors strong{padding:8px 10px 0;font-size:24px}.doors span{padding:0 10px 10px;font-size:16px}
+@media(max-width:600px){.g3,.g4,.g5{grid-template-columns:repeat(2,minmax(0,1fr))}.photo,.hero{grid-template-columns:minmax(0,1fr) minmax(0,36%)}.wall{margin:0}.name{padding:8px}.name h1{font-size:34px}.doors{grid-template-columns:repeat(2,minmax(0,1fr))}.doors strong{padding:8px 10px 0;font-size:24px}.doors span{padding:0 10px 10px;font-size:16px}
 .opts.four{grid-template-columns:repeat(2,minmax(0,1fr))}.card strong{font-size:18px}.acts .btn{flex:1 1 100%;text-align:center}}
 @media(max-width:380px){.g3,.g4,.g5{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

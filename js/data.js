@@ -28,20 +28,16 @@ const ICONS = {
 };
 
 const DOORS = [
-  ['bicycle', 'bicycle', 'Learn', 'Courses and practice', '#learn', 'A moving bicycle'],
+  ['bicycle', 'bicycle', 'Learn', 'Practice by topic', '#learn', 'A moving bicycle'],
   ['prism', 'prism', 'Labs', 'Test it yourself', '#labs', 'Light splitting in a prism'],
   ['power', 'powerlines', 'STEM', 'Projects and circuits', '#stem', 'An engineer with a laptop at sunset'],
   ['', '', 'Research', 'Real data, real questions', '#research', 'The TESS telescope collects light from two stars that orbit each other']
 ];
 
 const CARDS = {
-  courses: [
-    ['ramp', 'Physics 11', 'Investigate motion, forces, momentum, energy and waves.', 'Grade 11', '#learn'],
-    ['led', 'Applied Physics 12', 'Build circuits and study a real binary star.', 'Grade 12', '#stem'],
-    ['mars', 'AP Physics 1', 'Solve problems from motion to fluids, and practise exam questions.', 'AP', '#learn']],
   made: [
     ['ramp', 'Virtual Ramp Lab', 'Change the angle. What happens to the acceleration?', 'Interactive lab', RAMP],
-    ['mars', 'Hope Probe', 'Explore gravity on Mars.', 'AP Physics 1 lesson', HOPE],
+    ['mars', 'Hope Probe', 'Explore gravity on Mars.', 'Interactive lesson', HOPE],
     ['tether', 'Space debris tether', 'Test a way to bring space debris down.', 'Grade 12 research', TETHER],
     ['oodra', 'OO Draconis', 'Study a binary star with real TESS data.', 'Supervised by AUS', '#research'],
     ['truss', 'Bridge challenge', 'Design and test a coffee stirrer bridge.', 'Grade 11 competition', '#achievements']],
@@ -54,9 +50,9 @@ const CARDS = {
     ['@play', 'Watch workbook lessons', 'See workbook problems solved step by step.', 'YouTube playlist', 'https://www.youtube.com/playlist?list=PLcGwBuuyleFf6bBs3FunB6Xx5xQeWuL1n'],
     ['albert', 'Estimate your score', 'Turn practice marks into a likely AP score.', 'Albert', 'https://www.albert.io/blog/ap-physics-1-score-calculator/']],
   ourlabs: [
-    ['ramp', 'Virtual Ramp Lab', 'How does the angle change a cart’s acceleration?', 'Grade 11 and AP', RAMP],
-    ['mars', 'Hope Probe', 'How does gravity on Mars compare with Earth?', 'AP Physics 1', HOPE],
-    ['tether', 'Space debris tether', 'Which design brings debris down fastest?', 'Grade 12 research', TETHER]],
+    ['ramp', 'Virtual Ramp Lab', 'How does the angle change a cart’s acceleration?', 'Motion on a slope', RAMP],
+    ['mars', 'Hope Probe', 'How does gravity on Mars compare with Earth?', 'Gravity', HOPE],
+    ['tether', 'Space debris tether', 'Which design brings debris down fastest?', 'Forces in orbit', TETHER]],
   morelabs: [
     ['phet', 'PhET', 'Explore almost any physics topic.', 'Simulations', 'https://phet.colorado.edu/en/simulations/filter?subjects=physics&type=html'],
     ['gizmos', 'Gizmos', 'Follow a guided investigation.', 'School login', 'https://gizmos.explorelearning.com'],

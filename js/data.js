@@ -2,7 +2,8 @@
    To add a card, copy one line, then change: picture, title, sentence, small label, link.
    Pictures are in the img folder. A name that starts with "@" is a drawn icon (see ICONS). */
 const SITE = {
-  teacherFolder: ''   // paste the SharePoint or OneDrive folder link between the quotes
+  teacherFolder: '',   // paste the SharePoint or OneDrive folder link between the quotes
+  certificateForm: 'https://forms.cloud.microsoft/r/mGQFwpneCi'   // the Microsoft Form that teachers fill in to ask for a certificate
 };
 const TE = 'https://www.teachengineering.org/activities/', TK = 'https://www.tinkercad.com/projects/', SB = 'https://www.sciencebuddies.org/science-fair-projects/', YT = 'https://youtu.be/';
 const RAMP = 'https://ramp.physicslearninghub.com', HOPE = 'https://hopeprobe.physicslearninghub.com', TETHER = 'https://plasmacontactorresearch.physicslearninghub.com';

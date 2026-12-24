@@ -150,9 +150,9 @@ function course(id) {
     <div class="row" style="display:block">${c.try.map((q, i) => `<div class="item"><p>${i + 1}. ${q[0]}</p><div id="try${i}"></div></div>`).join('')}</div><p id="score" role="status"></p>
     <h2>Teach</h2><p>${c.teach}</p>${tick('teach', 'I have used this with my students.')}
     <h2>Share</h2><p>Bring this to the team meeting: ${c.share[0].toLowerCase() + c.share.slice(1)}</p>${tick('share', 'I have shared my evidence with the team.')}
-    <p id="cert" role="status"></p>`;
+    <h2>Certificate</h2><p id="cert" role="status"></p><div class="row"><a class="btn" href="${SITE.certificateForm}">Request my certificate</a></div><p>The form opens with your school Microsoft account.</p>`;
   let got = 0, right = 0;
-  const cert = () => $('cert').innerHTML = tdone(c) === 4 ? '<b class="tick">All four steps are done.</b> Take your evidence to the Physics Coordinator, who checks it and signs your certificate.' : 'Your ticks are saved on this device. They remind you what is left. The Physics Coordinator checks the evidence before signing a certificate.';
+  const cert = () => $('cert').innerHTML = tdone(c) === 4 ? '<b class="tick">All four steps are done.</b> Fill in the form and upload your evidence. The Physics Coordinator checks it and signs your certificate.' : 'Your ticks are saved on this device. Finish all four steps, then fill in the form and upload your evidence. The Physics Coordinator checks it before signing a certificate.';
   c.try.forEach((q, i) => ask($('try' + i), q[1].map((t, j) => ({ t, ok: j === q[2] })), q[3], ok => {
     got++; if (ok) right++;
     if (got === c.try.length) { s.try = 1; save(); $('score').innerHTML = `<b>You matched ${right} of ${got}.</b> ${right === got ? 'Well done.' : 'Read the notes under the ones you missed.'}`; cert(); }

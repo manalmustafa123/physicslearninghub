@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physics Learning Hub</title>
+<meta name="description" content="Physics lessons, adaptive practice, virtual labs, STEM projects and teacher courses.">
+<link rel="canonical" href="https://physicslearninghub.com/">
+<meta property="og:title" content="Physics Learning Hub">
+<meta property="og:description" content="For teaching and learning physics">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://physicslearninghub.com/">
+<meta property="og:image" content="https://physicslearninghub.com/img/hero-turbine.jpg">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@500;700&amp;family=Figtree:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#home">Physics Learning Hub</a>
+  <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#home">Home</a><a href="#learn">Learn</a><a href="#labs">Labs</a><a href="#stem">STEM</a><a href="#research">Research</a><a href="#teach">Teach</a><a href="#achievements">Achievements</a>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+
+<section data-view="home">
+  <div class="wall"><div class="wall-in">
+    <div class="lead">
+      <video poster="img/hero-turbine.jpg" src="media/hydro.mp4" muted loop playsinline aria-label="Hydropower: turbine, transformers, river and dam"></video>
+      <div class="name"><h1>Physics<br>Learning Hub</h1><p>For teaching and learning physics</p></div>
+    </div>
+    <div class="doors" id="doors"></div>
+  </div></div>
+  <div class="band">
+    <div class="split">
+      <div><h2>Students, start here</h2><p>A short check shows you where to begin. The questions then get easier or harder with your answers, and every mistake gets a hint.</p></div>
+      <a class="btn" href="#learn">Find my starting point</a>
+    </div>
+    <div class="grid g3" data-cards="courses"></div>
+  </div>
+  <div class="photo">
+    <video poster="img/hero-teach.jpg" src="media/teach.mp4" muted loop playsinline aria-label="Close-ups from our physics workshops: teachers pointing at the screen, student logbooks and laptop screens"></video>
+    <div class="over"><h2>Teachers, train here</h2><p>Short courses built around your next lesson. Learn it, try it, teach it, then bring back what happened.</p><a class="btn" href="#teach">See the courses</a></div>
+  </div>
+  <div class="band"><h2>Made in our classes</h2><div class="grid g5" data-cards="made"></div></div>
+</section>
+
+<section data-view="learn" hidden>
+  <div class="hero"><video poster="img/hero-bicycle.jpg" src="media/bicycle.mp4" muted loop playsinline aria-label="A moving bicycle"></video><div class="cap"><h1>Start where you are</h1><p>Two right answers in a row move you up. A mistake gives you a hint and another try.</p></div></div>
+  <div class="band learn">
+    <aside><h2>Your topics</h2><div id="topics"></div><p class="small">Your progress is saved only on this device. Nobody else can see it.</p>
+      <div class="row"><button class="btn line" type="button" id="again">Take the check again</button><button class="btn line" type="button" id="summary">Show my teacher</button></div></aside>
+    <div id="stage"></div>
+  </div>
+  <div class="band tight"><h2>AP Physics 1 Success Center</h2><p>Eight units: kinematics, forces, energy, momentum, torque, rotating systems, oscillations and fluids.</p><div class="grid g4" data-cards="ap"></div></div>
+</section>
+
+<section data-view="labs" hidden>
+  <div class="hero"><video poster="img/hero-prism.jpg" src="media/prism.mp4" muted loop playsinline aria-label="White light splitting into colours in a prism"></video><div class="cap"><h1>Virtual labs</h1><p>Change one thing, collect your data and explain the pattern.</p></div></div>
+  <div class="band"><h3>Made for our classes</h3><p>Labs you will find only here.</p><div class="grid g3" data-cards="ourlabs"></div></div>
+  <div class="band tight"><h3>More virtual labs</h3><p>Pick one for the topic you are studying.</p><div class="grid g4" data-cards="morelabs"></div></div>
+  <div class="band tight"><h3>Data tools</h3><p>Turn measurements into evidence.</p><div class="grid g3" data-cards="datatools"></div></div>
+</section>
+
+<section data-view="stem" hidden>
+  <div class="hero"><video poster="img/hero-powerlines.jpg" src="media/power.mp4" muted loop playsinline aria-label="An engineer with a laptop beside power lines at sunset"></video><div class="cap"><h1>STEM projects</h1><p>Learn the basics, build a circuit, then choose a project.</p></div></div>
+  <div class="band"><div class="split"><div><h2>Basics first</h2><p>Open each lesson, then take its quick check to earn a tick.</p></div><p class="count" id="count"></p></div><div id="basics"></div></div>
+  <div class="band tight"><h2>Choose your project</h2><p>Start with one star. Move up when your project works and you can explain why. Read the <a href="https://discovere.org/wp-content/uploads/2025/09/Project-Rubric.pdf">project rubric</a> before you begin.</p>
+    <div class="grid g3 keys" id="keys"></div>
+    <div class="filters" id="filters" role="group" aria-label="Show projects by level"></div>
+    <div id="projects"></div></div>
+</section>
+
+<section data-view="research" hidden>
+  <div class="sky">
+    <div class="skytop"><h1>Research</h1><p>Ask a real question, use real data and share what you find.</p></div>
+    <div class="skyrow">
+      <figure><canvas id="stars" role="img" aria-label="A small yellow star orbits a larger, hotter blue star. Their light travels to the TESS space telescope, which measures the total brightness."></canvas><figcaption id="skynow"></figcaption></figure>
+      <figure><canvas id="curve" role="img" aria-label="Real light curve of OO Draconis. The brightness falls to about 0.69 in the primary eclipse and 0.85 in the secondary eclipse."></canvas><figcaption id="curvenow"><b class="dot">Blue dots:</b> TESS measurements. <b class="red">Red line:</b> their average.</figcaption></figure>
+    </div>
+    <div class="skyctl"><button class="btn line" type="button" id="play">Pause</button><p>Drag along the curve to move the stars. TESS faces them and collects both beams of light: white from the hotter star and yellow from the cooler star. Not to scale.</p></div>
+  </div>
+  <div class="band two"><div><h2>Stellar Research: OO Dra Binary System</h2><p>Applied Physics 12 students study two stars that pass in front of each other. They use real data from the TESS space telescope, under the supervision of the American University of Sharjah.</p><p>The stars circle each other every 1.24 days. TESS sees them as one point of light, so it measures how their total brightness changes.</p></div>
+    <div><h3>Think about it</h3><p>Why is the primary eclipse deeper than the secondary eclipse?</p><p>Pause at each eclipse. Which star is in front?</p><p class="small">Real curve: NASA TESS data of OO Dra, folded on one orbit. Read from Figure 1 of Kovalev and Asa’d (AUS), draft 2026. The star sizes and orbit are from <a href="https://arxiv.org/abs/1710.06546">Lee and others (2017)</a>. The star colours are simplified.</p></div></div>
+  <div class="band tight"><h3>Tools for the star project</h3><div class="grid g3" data-cards="startools"></div></div>
+  <div class="band tight"><h3>Read and write like a scientist</h3><div class="grid g4" data-cards="writing"></div></div>
+  <div class="band tight"><h3>Free university resources</h3><div class="grid g4" data-cards="uni"></div></div>
+  <div class="band tight"><h3>Present your work</h3><div class="grid g4" data-cards="design"></div></div>
+</section>
+
+<section data-view="teach" hidden>
+  <div class="hero"><video poster="img/hero-teach.jpg" src="media/teach.mp4" muted loop playsinline aria-label="Close-ups from our physics workshops: teachers pointing at the screen, student logbooks and laptop screens"></video><div class="cap"><h1>Teacher courses</h1><p>Practical physics training you can use in your next lesson.</p></div></div>
+  <div class="band"><h2>Every course works the same way</h2>
+    <ol class="steps"><li><strong>Learn</strong>One short lesson.</li><li><strong>Try</strong>Do the task and check your answers.</li><li><strong>Teach</strong>Use it once with your students.</li><li><strong>Share</strong>Bring one piece of student work to the team meeting.</li></ol>
+    <p><b>Finish all four steps to earn your certificate.</b> The Physics Coordinator checks your evidence and signs it.</p></div>
+  <div class="band tight"><h2>Seven courses</h2><div class="grid g4" id="tcourses"></div></div>
+  <div class="band tight"><h3>Platforms for your lessons</h3><div class="grid g4" data-cards="platforms"></div></div>
+  <div class="teal split"><div><h2>Private teacher files</h2><p id="foldernote"></p></div><span id="folder"></span></div>
+</section>
+
+<section data-view="course" hidden><div class="band course" id="course"></div></section>
+
+<section data-view="achievements" hidden>
+  <div class="band"><h1>Achievements</h1>
+    <div class="about"><picture><source srcset="img/nextgen-logo-still.svg" media="(prefers-reduced-motion:reduce)"><img src="img/nextgen-logo.svg" width="700" height="770" alt="ASCS NAS NextGen Physicists Initiative logo: a white star and a yellow star orbit each other while a dot follows their light curve. Investigate, innovate, communicate."></picture>
+      <div><h2>About the initiative</h2><p class="goal">Our goal is to inspire students to think, investigate, design and communicate like future physicists.</p>
+        <h3>The goal in action</h3>
+        <ul class="proof">
+          <li><a href="#research">University collaboration</a><span>Grade 12 students study a binary star under the supervision of AUS.</span></li>
+          <li><b>Research-based projects</b><span>Students investigate space debris, swaying towers and Dubai’s traffic.</span></li>
+          <li><a href="#stem">Competitions</a><span>Grade 11 teams design, build and test bridges.</span></li>
+          <li><a href="#labs">Digital resources hub</a><span>Platforms, simulations, virtual labs and AP Physics resources are in one place.</span></li>
+        </ul></div></div>
+    <h2 class="init">What our students have produced</h2><div class="grid g3" data-cards="wins"></div></div>
+</section>
+
+<section data-view="vestra" hidden>
+  <div class="band vestra">
+    <a class="back" href="#achievements">All achievements</a>
+    <h1>VESTRA</h1>
+    <p class="q">Can a smart airbag vest protect motorbike riders? Grade 11 students used impulse to find out.</p>
+    <canvas id="vroad" role="img" aria-label="A car and a motorbike drive towards each other. When they meet, the rider's airbag vest inflates."></canvas>
+    <div class="vctl">
+      <label for="vcar">Car speed: <output id="vcaro" for="vcar">40 km/h</output><input type="range" id="vcar" min="10" max="70" step="5" value="40"></label>
+      <label for="vbike">Motorbike speed: <output id="vbikeo" for="vbike">40 km/h</output><input type="range" id="vbike" min="10" max="70" step="5" value="40"></label>
+      <button class="btn" type="button" id="vgo">Test the vest</button>
+    </div>
+    <div class="two vout">
+      <div>
+        <div class="grid g2"><div class="vbox no"><span>Without vest</span><b id="vf0"></b><span>in 0.050 s</span></div><div class="vbox yes"><span>With VESTRA</span><b id="vf1"></b><span>in <span id="vt1"></span></span></div></div>
+        <p id="vsay" aria-live="polite"></p>
+        <h3>Think about it</h3>
+        <p>The two shaded areas on the graph are equal. What does the area show?</p>
+        <p>Raise both speeds. Does the vest help more, or less?</p>
+      </div>
+      <canvas id="vgraph" role="img" aria-label="Force against impact time. The box without the vest is tall and narrow. The box with the vest is lower and wider. Both have the same area."></canvas>
+    </div>
+  </div>
+  <div class="band two tight">
+    <div><h2>The students’ idea</h2><p>In a crash, the rider’s momentum changes by the same amount with or without a vest. An airbag makes the change take longer, so the average force is smaller.</p><p><b>F = Δp ÷ Δt</b></p><p>The team wrote a simulation, tested different speeds and compared the forces.</p>
+      <p class="small">This is a simple classroom model, not a safety test of a real vest. It uses an 80 kg rider and the average force only. Always wear a helmet and protective clothing.</p></div>
+    <div><h3>Their original simulation</h3><video class="orig" poster="img/vestra-original.jpg" src="media/vestra.mp4" muted loop playsinline aria-label="Recording of the students' simulation"></video></div>
+  </div>
+</section>
+
+<section data-view="damper" hidden>
+  <div class="band vestra">
+    <a class="back" href="#achievements">All achievements</a>
+    <h1>Taming the sway</h1>
+    <p class="q">Can a swinging mass keep a skyscraper still? Grade 11 students built two model towers to find out.</p>
+    <div class="grid g2 towers">
+      <figure><figcaption>Without a damper</figcaption><canvas id="t0" role="img" aria-label="Model tower without a damper. It keeps swaying for about 15 seconds."></canvas><canvas id="a0" class="acc" role="img" aria-label="Measured acceleration without a damper. It dies away slowly over 15 seconds."></canvas></figure>
+      <figure><figcaption>With a damper</figcaption><canvas id="t1" role="img" aria-label="Model tower with a padlock hanging as a pendulum between rubber bands. It stops swaying after about 8 seconds."></canvas><canvas id="a1" class="acc" role="img" aria-label="Measured acceleration with the damper. It dies away in about 8 seconds."></canvas></figure>
+    </div>
+    <div class="vctl"><button class="btn" type="button" id="shake">Shake the towers</button><p>Time: <b id="ttime">0.0 s</b>. Drag along a graph to go to any moment. The towers follow the students’ real measurements, and the sway is drawn larger than it was.</p></div>
+  </div>
+  <div class="band two tight">
+    <div><h2>What they found</h2>
+      <table><tr><th></th><th>Without</th><th>With damper</th><th>Change</th></tr><tr><td>Average acceleration</td><td>0.38 m/s²</td><td>0.20 m/s²</td><td><b class="tick">47% less</b></td></tr><tr><td>Time to settle</td><td>about 15 s</td><td>about 8 s</td><td><b class="tick">47% less</b></td></tr><tr><td>Maximum acceleration</td><td>2.30 m/s²</td><td>2.14 m/s²</td><td>7% less</td></tr></table>
+      <h3 style="margin-top:36px">Think about it</h3><p>Both towers were shaken in the same way. Where did the energy go in the tower with the damper?</p><p>Why did the maximum acceleration change so little?</p></div>
+    <div><h2>How it works</h2><img class="model" src="img/damper-model.jpg" alt="The students' two wooden model towers. A padlock hangs between rubber bands in the left tower." loading="lazy">
+      <p>A padlock hangs as a pendulum, and rubber bands act as springs. As the tower sways, energy passes to the padlock and the rubber bands turn it into heat.</p><p>Taipei 101 in Taiwan uses a giant pendulum in the same way.</p><p class="small">Supervisor: Manal Mustafa. A phone on each tower measured the acceleration. The swing of the padlock on this page is drawn, not measured.</p></div>
+  </div>
+</section>
+<section data-view="traffic" hidden>
+  <div class="band vestra">
+    <a class="back" href="#achievements">All achievements</a>
+    <h1>Breaking the traffic wave</h1>
+    <p class="q">Why does a jam move backwards while every car moves forwards? Grade 11 students studied Dubai’s traffic as a wave.</p>
+    <div class="roads">
+      <figure><figcaption>Fixed-time light</figcaption><canvas id="r0" role="img" aria-label="Cars reach a traffic light that changes at fixed times. They stop, and the queue grows backwards."></canvas></figure>
+      <figure><figcaption>Light that adapts</figcaption><canvas id="r1" role="img" aria-label="The same cars reach a light that turns red when it sees a gap. Fewer cars stop."></canvas></figure>
+    </div>
+    <div class="vctl"><button class="btn" type="button" id="tgo">Pause</button><p><span class="dot" style="background:#ff5148"></span>stopped <span class="dot" style="background:#ffb43a"></span>slow or braking <span class="dot" style="background:#5ce1e6"></span>moving freely. The same cars reach both lights. This drawing uses a simple rule, not the students’ AI model.</p></div>
+  </div>
+  <div class="band two tight">
+    <div><h2>What they found</h2><p>Stop-and-go waves each hour, from the students’ simulation:</p>
+      <p class="key"><span class="dot" style="background:#ff7a72"></span>fixed light <span class="dot" style="background:#5ce1e6"></span>AI light</p><div class="cmp"><strong>Sheikh Zayed Road</strong><div><i style="width:85%"></i><b>41</b></div><div><i class="ai" style="width:50%"></i><b>24</b></div></div><div class="cmp"><strong>Mall of the Emirates</strong><div><i style="width:77%"></i><b>37</b></div><div><i class="ai" style="width:46%"></i><b>22</b></div></div><div class="cmp"><strong>Business Bay</strong><div><i style="width:100%"></i><b>48</b></div><div><i class="ai" style="width:56%"></i><b>27</b></div></div>
+      <p><b class="tick">41% to 44% fewer waves</b> at the three places. The students also report queues 38% shorter and 29% fewer stops.</p></div>
+    <div><h2>Try the wave</h2><canvas id="dgraph" role="img" aria-label="Students’ graph. As density rises from 20 to 140 vehicles per km, wave speed changes from minus 3 to minus 28 km/h."></canvas>
+      <label for="dens">How crowded is the road?</label><input type="range" id="dens" min="20" max="140" value="65"><p id="dsay" aria-live="polite"></p><p class="small">The points are the students’ values. A minus sign means that the wave moves against the traffic.</p></div>
+  </div>
+  <div class="band two tight">
+    <div><h2>How the AI light works</h2><p>The model reads the density, flow rate, wave speed and time of day. It tries different green and red times, and earns a reward when fewer waves form. It updates every 30 seconds.</p></div>
+    <div><h2>Think about it</h2><p>Each stop changes a car’s momentum. What happens to the force if the driver brakes over a longer time?</p><p>The students tested their light in a simulation. What could be different with real drivers?</p></div>
+  </div>
+</section>
+</main>
+
+<footer class="teal foot"><a class="mark" href="#achievements"><picture><source srcset="img/nextgen-logo-still.svg" media="(prefers-reduced-motion:reduce)"><img src="img/nextgen-logo.svg" width="700" height="770" alt="ASCS NAS NextGen Physicists Initiative: see our achievements"></picture></a><div class="ftext"><div><strong>Physics Learning Hub</strong><p>By the ASCS-NAS NextGen Physicists initiative</p></div><div><p>Physics Coordinator: Manal Mustafa</p><p><a href="mailto:manal.mustafa@nas.ascs.sch.ae">manal.mustafa@nas.ascs.sch.ae</a></p></div><p class="small">Linked lessons, logos and preview pictures belong to their owners. The glowing stars follow an <a href="https://commons.wikimedia.org/wiki/File:Algol-type_variable_binary_star_animation_5.gif">animation by Merikanto</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, redrawn.</p></div></footer>
+
+<dialog id="dlg"><div id="dlgin"></div></dialog>
+<script src="js/data.js"></script>
+<script src="js/practice.js"></script>
+<script src="js/oodra.js"></script>
+<script src="js/vestra.js"></script>
+<script src="js/damper-data.js"></script>
+<script src="js/damper.js"></script>
+<script src="js/traffic.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
